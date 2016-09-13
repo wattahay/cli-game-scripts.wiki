@@ -7,7 +7,7 @@
 ;Genre
 : Action, Strategy
 ;Theme
-: [http://www.myabandonware.com/media/screenshots/b/beast-3d/beast_1.png Survival Horror]
+: [http://www.myabandonware.com/media/screenshots/b/beast-3d/beast_1.png Intro] | [http://www.myabandonware.com/media/screenshots/b/beast-3d/beast_3.png Game]
 ;Publisher
 : Dan Baker
 ;Developers
