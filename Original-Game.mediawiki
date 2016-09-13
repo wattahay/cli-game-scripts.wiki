@@ -7,7 +7,7 @@
 ;Genre
 : Action, Strategy
 ;Theme
-: Survival Horror
+: [http://www.myabandonware.com/media/screenshots/b/beast-3d/beast_1.png Survival Horror]
 ;Publisher
 : Dan Baker
 ;Developers
@@ -17,3 +17,4 @@
 : Derrick Shadel
 ; Contact
 : Send $20 to Dan Baker, PO BOX 1174, Orem UT 84057
+
