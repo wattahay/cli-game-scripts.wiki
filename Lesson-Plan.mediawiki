@@ -1,0 +1,27 @@
+# Codecademy's course on Python, at least up through the Battleship game.
+# Get familiar with a few VIM commands
+# Create python script file
+# **Write and Run a simple terminal python script**
+# Create shell aliases
+# Write board array function
+# Write print board function
+# '''Print a blank board'''
+# Create character variables
+#* Learn Unicode character codes
+# Colorize character variables
+# Write function to create a yellow boarder
+# '''Print a board with a yellow boarder'''
+# Write a function to distribute level 1 yellow blocks
+# Write a function to distribute level 1 green boxes
+# '''Print a board with yellow blocks and green boxes'''
+# Write a function to place beasts
+# Write a function to place a player
+# '''Print a board with the beasts and player'''
+# Write a main ''while loop'' to clear the board and reprint it with beasts and players
+# Write a dumby function to move beasts
+# '''Run a script with moving beasts'''
+# Learn a minimal function for accepting keyboard input
+# Write a ''while loop'' to accept keyboard input
+# '''Run a script with key commands to quit and pause'''
+# Learn minimal function for multi-threading
+# Write a function to move the player with keyboard input
