@@ -10,7 +10,10 @@
 : Survival Horror
 ;Publisher
 : Dan Baker
-;Developer
+;Developers
 : Dan Baker
-;Perspective
-: Top-Down
+: Alan Brown
+: Mark Hamilton
+: Derrick Shadel
+; Contact
+: Send $20 to Dan Baker, PO BOX 1174, Orem UT 84057
