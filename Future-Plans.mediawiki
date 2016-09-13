@@ -1,0 +1,5 @@
+* Write a version to learn C
+* ReWrite python version with 'Curses' instead of colorama
+* Write a minimal version for server consoles
+* Do a complete code-worthy ReWrite with all hindsight knowledge
+* Write other games like a terminal-based Minecraft
