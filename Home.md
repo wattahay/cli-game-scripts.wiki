@@ -1,5 +1,3 @@
-[[Lesson Plan]] | [[Resources]] | [[Notes]] | [[Future Plans]] | [[Original Game]]
-
 ### Welcome to the pybeast wiki!  
 
 This is a personal pet project to learn python 3 and git. 
