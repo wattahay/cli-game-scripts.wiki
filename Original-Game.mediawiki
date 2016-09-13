@@ -1,0 +1,16 @@
+;Year
+: 1984
+;Platform
+: DOS
+;Released in
+: United States
+;Genre
+: Action, Strategy
+;Theme
+: Survival Horror
+;Publisher
+: Dan Baker
+;Developer
+: Dan Baker
+;Perspective
+: Top-Down
