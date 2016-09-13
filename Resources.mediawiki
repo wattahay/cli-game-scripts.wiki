@@ -1,1 +1,2 @@
-['Original game runable on DOSBox'|http://www.myabandonware.com/game/beast-3d]
+* [http://www.myabandonware.com/game/beast-3d Original game runable on DOSBox]
+* [http://www.alanwood.net/unicode/box_drawing.html Unicode Character Codes]
