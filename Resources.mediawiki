@@ -2,3 +2,5 @@
 * [http://www.codecademy.com Codecademy.com]
 * [http://www.alanwood.net/unicode/box_drawing.html Unicode Character Codes]
 * [https://pypi.python.org/pypi/colorama colorama]
+* [[The inkey Function]]
+* [[Simple Multi-Threading]]
