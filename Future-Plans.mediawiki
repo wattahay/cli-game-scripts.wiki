@@ -6,3 +6,4 @@
 * Add extra features
 ** eggs can be moved by pushing them ahead of green boxes
 ** eggs display 9-step countdown to hatching monsters
+** board that fills space of terminal/console
