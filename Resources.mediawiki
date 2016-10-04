@@ -1,6 +1,7 @@
 * [http://www.myabandonware.com/game/beast-3d Original game runable on DOSBox]
 * [http://www.codecademy.com Codecademy.com]
 * [http://www.alanwood.net/unicode/box_drawing.html Unicode Character Codes]
-* [https://pypi.python.org/pypi/colorama colorama]
+* [http://wiki.bash-hackers.org/scripting/terminalcodes ANSI Terminal Codes]
+* [http://www.soundeffectsplus.com/ Free Sounds]
 * [[The inkey Function]]
 * [[Simple Multi-Threading]]
