@@ -1,4 +1,3 @@
-{{CURRENTTIMESTAMP}}
 
 Controls
 	movement: wasd / arrows / vi (hjkl)
