@@ -1,0 +1,27 @@
+{{CURRENTTIMESTAMP}}
+
+Controls
+	movement: wasd / arrows / vi (hjkl)
+
+	pull: toggle / single / switch
+
+	quit: 'q' / custom
+
+Piece Counts
+	Blocks	________________________________________________________________Total Spaces: 800
+
+	Boxes	________________________________________________________________Used Spaces: 118
+
+	Beasts	________________________________________________________________Remaining: 682
+
+	Monsters
+
+	Eggs
+Pawn Speeds
+	Beasts_______________Slower |||||||||||||||| Faster
+
+	Monsters_____________Slower |||||||||||||||| Faster
+
+	Egg Countdown________Slower |||||||||||||||| Faster
+
+	Egg Wait_____________Shorter|||||||||||||||| Longer
