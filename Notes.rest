@@ -23,4 +23,4 @@ Pawn Speeds
 
 	Egg Countdown________Slower |||||||||||||||| Faster
 
-	Egg Wait_____________Shorter |||||||||||||||| Longer
+	Egg Wait_____________Slower |||||||||||||||| Faster
