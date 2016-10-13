@@ -6,21 +6,25 @@ Controls
 
 	quit: 'q' / custom
 
-Piece Counts
-	Blocks...................................................Total Spaces: 800
+Level Setup
+	Block Type  Yellow / Orange
+  
+	Block Count...................................................Total Spaces: 800
 
-	Boxes....................................................Used Spaces: 118
+	Box Count....................................................Used Spaces: 118
 
-	Beasts...................................................Remaining: 682
+	Beast Count...................................................Remaining: 682
 
-	Monsters
+	Monster Count
 
-	Eggs
+	Egg Count
 Pawn Speeds
 	Beasts_______________Slower |||||||||||||||| Faster
 
 	Monsters_____________Slower |||||||||||||||| Faster
 
-	Egg Countdown________Slower |||||||||||||||| Faster
+	Eggs
 
-	Egg Wait_____________Slower |||||||||||||||| Faster
+		Timer____________Slower |||||||||||||||| Faster
+
+		Incubation_____________Shorter |||||||||||||||| Longer
