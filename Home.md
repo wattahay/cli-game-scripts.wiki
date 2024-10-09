@@ -1,14 +1,9 @@
-[[Lesson Plan]] | [[Resources]] | [[Notes]] | [[Future Plans]] | [[Original Game]]
+[[Original Game]] | [[Resources]] | [[Notes]] | [[Future Plans]]
 
-### Welcome to the pybeast wiki!  
+### This is about pybeast
 
-This is a personal pet project to learn python 3 and git. 
+This was a personal pet project to get an introduction to Python.
 
-I will be developing a lesson plan of sorts along the way.
+### Beast is an actual abandonware DOS game from 1984
 
-### Project Goals
 
-1. Absorb basic skills in a fun way.
-2. Create a personal demand for learning greater skills.
-3. Develop a modest BEAST game with similar playability to the original
-4. Guide others through stages of skill development
