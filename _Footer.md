@@ -1,1 +1,1 @@
-[[Lesson Plan]] | [[Resources]] | [[Notes]] | [[Future Plans]] | [[Original Game]]
+[[Resources]] | [[Notes]] | [[Original Game]]
