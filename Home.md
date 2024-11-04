@@ -1,8 +1,8 @@
-[[Original Game]] | [[Resources]] | [[Notes]] | [[Future Plans]]
-
 ### Beast was a Game
 
-Beast is an actual abandonware DOS game from 1984.
+Beast was an actual DOS game circa 1984: [[Original Game]]
+
+
 
 
 
