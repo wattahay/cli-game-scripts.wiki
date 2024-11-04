@@ -1,1 +1,1 @@
-[[Resources]] | [[Notes]] | [[Original Game]]
+[[Original Game]]
