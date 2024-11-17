@@ -9,11 +9,12 @@ The compiled executable was 19K, and it made really cool noises. You could move 
 * DOS
 * Released in: **United States**
 * Genre: **Action, Strategy**
-* Theme [http://www.myabandonware.com/media/screenshots/b/beast-3d/beast_1.png Intro] | [http://www.myabandonware.com/media/screenshots/b/beast-3d/beast_3.png Game]
 * Developers: **Dan Baker, Alan Brown, Mark Hamilton, Derrick Shadel**
 * Contact: Send 0 to Dan Baker, PO BOX 1174, Orem UT 84057
 
-
+* [https://www.myabandonware.com/game/beast-3d](https://www.myabandonware.com/game/beast-3d)
+* [https://www.dosgames.com/game/beast/#dosbox-div](https://www.dosgames.com/game/beast/#dosbox-div)
+* [https://en.wikipedia.org/wiki/Beast_(video_game)](https://en.wikipedia.org/wiki/Beast_(video_game))
 
 
 
