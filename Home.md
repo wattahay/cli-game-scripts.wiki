@@ -2,7 +2,7 @@
 
 [Beast was an actual DOS game circa 1984.](https://www.dosgames.com/game/beast/#dosbox-div)
 
-The compiled executable is under 8K, and it made really cool noises. You could move diagonally.
+The compiled executable is under 8K, and it made really cool sounds. You could move diagonally.
 
 * 1984
 * DOS
