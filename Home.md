@@ -4,12 +4,12 @@
 
 The compiled executable was 19K, and it made really cool noises. You could move diagonally.
 
-* Year: **1984**
-* Platform: **DOS**
-* Released in: **United States**
-* Genre: **Horror, Action, Strategy**
-* Developers: **Dan Baker, Alan Brown, Mark Hamilton, Derrick Shadel**
-* Contact: Send 0 to Dan Baker, PO BOX 1174, Orem UT 84057
+* 1984
+* DOS
+* Release in United States
+* Horror, Action, Strategy
+* Developers: Dan Baker, Alan Brown, Mark Hamilton, Derrick Shadel
+* "Send Money to Dan Baker, PO BOX 1174, Orem UT 84057"
 
 ### Links
 
