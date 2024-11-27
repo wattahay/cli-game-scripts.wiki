@@ -1,4 +1,4 @@
-## Inline Cursor Movement
+When printing to the terminal, practically all terminals will understand these inline cursor movements using these escape sequences.
 
 * \033[#A cursor up # lines
 * \033[#B cursor down # lines
@@ -31,3 +31,9 @@
 
 * \033[s save current cursor position
 * \033[u return cursor to last saved position
+
+***
+
+### Prefix
+
+\033 could be replaced in this case with \x1B
