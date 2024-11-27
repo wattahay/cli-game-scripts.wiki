@@ -1,4 +1,4 @@
-When printing to the terminal, practically all terminals will understand these inline cursor movements using these escape sequences.
+When printing to the terminal, practically all terminals will interpret these escape sequences for cursor movements, when using them inline with quoted text.
 
 * \033[#A cursor up # lines
 * \033[#B cursor down # lines
