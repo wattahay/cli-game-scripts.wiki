@@ -34,6 +34,8 @@ When printing to the terminal, practically all terminals will interpret these es
 
 ***
 
+* \033[0m resets all formatting, but does not effect cursor position
+
 ### Prefix
 
 \033 could be replaced  with \x1B (in this case of Python on Linux).
