@@ -36,4 +36,6 @@ When printing to the terminal, practically all terminals will understand these i
 
 ### Prefix
 
-\033 could be replaced in this case with \x1B
+\033 could be replaced  with \x1B (in this case of Python on Linux).
+
+It is said that \033 is in octal, whereas and \x1B is in hexidecimal, and that \x1B is more native to Linux systems. However, the difference is negligible, and I prefer to use \033 for readability. 
