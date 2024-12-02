@@ -1,5 +1,7 @@
 When printing to the terminal, practically all terminals will interpret these escape sequences for cursor movements, when using them inline with quoted text.
 
+***
+
 * \033[#A cursor up # lines
 * \033[#B cursor down # lines
 * \033[#C cursor right # places
@@ -29,6 +31,7 @@ When printing to the terminal, practically all terminals will interpret these es
 
 ***
 
+* \033[?25l hides the cursor from view
 * \033[s save current cursor position
 * \033[u return cursor to last saved position
 
