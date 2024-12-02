@@ -13,7 +13,7 @@ When printing to the terminal, practically all terminals will interpret these es
 ***
 
 * \033[#G cursor to column # from left of terminal
-* \033[#;#H cursor to row #,column # from top, left of terminal
+* \033[#;#H cursor to [row #;column #H from top, left of terminal
 
 ***
 
