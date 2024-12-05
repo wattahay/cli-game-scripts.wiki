@@ -1,5 +1,5 @@
 ## -f
-> e.g. `python3 beast.py -f`
+`python3 beast.py -f`
 
 This option makes the game fit to the terminal. There is a small border.
 
@@ -13,7 +13,7 @@ For now this option means that the intro screen is transparent because of a regr
 
 ## -f:x
 
-> e.g. `python3 beast.py -f:4`
+`python3 beast.py -f:4`
 
 Adding a number to the -f option creates more padding around a fitted board, but makes a smaller game size. Once again, the terminal can easily be increased in size either way. Pressing the 'r' key in-game will center the spacing.
 
@@ -21,7 +21,7 @@ Sometimes, with varying terminals the spacing behaves differently. This option c
 
 ## -w:xx
 
-> e.g. `python3 beast.py -f:4 -w:50`
+`python3 beast.py -f:4 -w:50`
 
 This specifies a custom board width. 
 
@@ -31,7 +31,8 @@ The same is true for the -h option.
 
 ## -h:xx
 
-> e.g. `python3 beast.py -f:4 -w:50`
-> e.g. `python3 beast.py -h:28 -w:50`
+`python3 beast.py -f:4 -w:50`
+
+`python3 beast.py -h:28 -w:50`
 
 Same as the -w option, but for height.
