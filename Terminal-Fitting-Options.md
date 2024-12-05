@@ -1,4 +1,5 @@
 ## -f
+> e.g. python3 beast.py -f
 
 This option makes the game fit to the terminal. There is a small border.
 
@@ -12,7 +13,11 @@ For now this option means that the intro screen is transparent because of a regr
 
 ## -f:x
 
-Adding a number to the -f option creates more padding around the board, but makes a smaller game size. Once again, the terminal can easily be increased in size anyway. Pressing the 'r' key in-game will even out the spacing.
+> e.g. python3 beast.py -f:4
+
+Adding a number to the -f option creates more padding around a fitted board, but makes a smaller game size. Once again, the terminal can easily be increased in size either way. Pressing the 'r' key in-game will center the spacing.
+
+Sometimes, with varying terminals the spacing behaves differently. This option can help with some terminals that might have flickering issues when the default spacing is not big enough to fit the board.
 
 ## -w:xx
 
