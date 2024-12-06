@@ -21,26 +21,20 @@ The steps to accomplish this might be numerous like:
 6. gzip psf to gz
 7. alter numbers in the script
 
-Once this was done, the process of using the script in the console might look like this:
+#### Using Fonts in Practice
+
+Once the above was done, the process of using the script in the console might look like this:
 
 1. custom font file included in repo
 2. setfont -o fontfilename.psf / bdf?
 2. setfont fontfilename
 3. setfont -h14 / -h16 / -h18 / -h20 / -h22 / -h32
 4. setfont -d
+5. run game script with -c option
 
-This would require no admin privileges, but it might require added attention to licensing.
+This could perhaps be done from the script without additional user steps, because these do not require admin privileges.
 
-On Fedora:
+#### Console Fonts in Fedora:
 
 `ls /usr/lib/kbd/consolefonts`
 
-### Font size in the console
-
-`setfont -d`
-
-(doubles the font size)
-
-`setfont -h32`
-
-(sets font size to 32)
