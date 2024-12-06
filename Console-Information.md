@@ -1,6 +1,14 @@
 As opposed to running in a GUI-based Terminal application.
 
+(I have not tried this yet.)
+
+Fonts used in the console are very minimal. They typically exclude some characters used in this script.
+
 ### Font size in the console
+
+`setfont -d`
+
+(doubles the font size)
 
 see [this help post](https://askubuntu.com/questions/1384501/installing-custom-fonts-on-ubuntu-server)
 
