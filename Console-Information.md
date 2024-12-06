@@ -2,16 +2,16 @@ As opposed to running in a GUI-based Terminal application.
 
 Ideally, a big point of a script like this game would be to use it without a GUI.
 
-Fonts used in the console are limited to 512 characters, which excludes the ones included in this game.
+Fonts used in the console are limited to 512 characters, which excludes some in this game script.
 
 Conceivably one would:
 
 1. add the right characters to a custom font file, within the 512.
 2. change the codes in the script to use the ones used in the custom font file
 
-The fonts I have encountered  are in psf format. In my few attempts, FontForge as been unable to recognize these in psf or psf.gz formats.
+The fonts I have encountered  are in psf format. In my few attempts, fontforge as been unable to recognize these in psf or psf.gz formats.
 
-The steps to accomplish this might be numerous like:
+The steps to get fontforge to recognize these might be like:
 
 1. convert psf font to bdf
 2. convert bdf to ttf
