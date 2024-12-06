@@ -40,7 +40,9 @@ This could perhaps be done from the script without additional user steps, becaus
 
 [see here](https://askubuntu.com/questions/1384501/installing-custom-fonts-on-ubuntu-server)
 
-`dnf install bdf2psf`
+`dnf install bdf2psf otf2bdf`
 
-This package
+These packages facilitate customizing a ttf or otf font to then convert to bdf or psf.
+
+I have not taken the time to go past a shallow understanding of the customization and conversion process. It is not straight forward, as there are issues controlling width and format. One can do it with some effort.
 
