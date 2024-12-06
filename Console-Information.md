@@ -1,0 +1,30 @@
+As opposed to running in a GUI-based Terminal application.
+
+### Font size in the console
+
+see [this help post](https://askubuntu.com/questions/1384501/installing-custom-fonts-on-ubuntu-server)
+
+#### choose a .ttf font file
+
+#### convert the .ttf font file
+
+The console does not use .ttf files
+
+`dnf/apt install otf2bdf`
+
+`otf2bdf -p 18 -r 96 -o fc-nerd.bdf fc-nerd.ttf`
+
+setfont options:
+
+```
+       -h H   Override font height.
+
+       -d     Doubles the size of the font, by replicating all of its pixels vertically and horizontally.  This is suitable for high pixel density (e.g. "4k") displays on
+              which the standard fonts are too small to be easily legible.  Due to kernel limitations, this is suitable only for 16x16 or smaller fonts.
+
+       -m file
+              Load console map or Unicode console map from file.
+
+       -o file
+              Save previous font in file.
+```
