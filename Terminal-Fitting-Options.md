@@ -1,13 +1,22 @@
 ## -f
 `python3 beast.py -f`
 
-This option makes the game fit to the terminal. There is a small border.
+This option makes the game fit to the existing terminalsize. There is a small border.
 
-Making the terminal bigger after starting the game works, and the 'r' key can be pressed to even out the borders after a resize.
+The game does not go lower than 40 width by 20 height.
+
+The game will NOT get bigger after the board is created. In the future this might be a pre-level setting.
+
+It makes sense to:
+
+1. make the terminal the desired size of the board
+2. start the game: `python3 beast.py -f`
+3. increase the size of the terminal
+4. start a level
+5. press 'r' to center the board
+6. the board will not get larger, but it will get centered
 
 However, making the terminal smaller than the board never works.
-
-There is a minimum size of 40 width by 20 height.
 
 For now this option means that the intro screen is transparent because of a regression bug, although it does not look bad.
 
