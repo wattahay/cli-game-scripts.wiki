@@ -2,6 +2,8 @@ As opposed to running in a GUI-based Terminal application.
 
 (I have not tried this yet.)
 
+Ideally, a big point of a script like this game would be to use it in places wear normal GUI application do not function.
+
 Fonts used in the console are very minimal. They typically exclude some characters used in this script.
 
 ### Font size in the console
