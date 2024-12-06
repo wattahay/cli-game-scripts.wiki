@@ -23,9 +23,10 @@ The steps to accomplish this might be numerous like:
 
 Once this was done, the process of using the script in the console might look like this:
 
-1. setfont -o fontfilename.psf / bdf?
-2. function adds custom chars to the fontfile
-3. setfont fontfilename
+1. custom font file included in repo
+2. setfont -o fontfilename.psf / bdf?
+2. setfont fontfilename
+3. setfont -h14 / -h16 / -h18 / -h20 / -h22 / -h32
 4. setfont -d
 
 This would require no admin privileges, but it might require added attention to licensing.
