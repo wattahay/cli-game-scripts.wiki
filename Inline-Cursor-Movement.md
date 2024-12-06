@@ -1,4 +1,28 @@
-When printing to the terminal, practically all terminals will interpret these escape sequences for cursor movements, when using them inline with quoted text.
+When printing to the terminal with Python, practically all terminals will interpret these escape sequences for cursor movements, when using them inline with text.
+
+### Using `x;xH`
+
+#### 0 and 1 do the same thing, so use 1 :(
+
+* `\033[0;0H` very top left position of terminal
+* `\033[1;1H` very top left position of terminal
+* `\033[2;2H` next position down, and next one right
+
+This has facilitated lurking off-by-one errors, because of tweaking a one or zero on different days.
+
+One should assume that **1** is the right place to start for most purposes. This is because incrementing from zero, creates a single missing line, or one single instance of a problem, where 0 and 1 did exactly the same thing over each other.
+
+### Using `xA, xB, xC, and xD`
+
+#### Again, 0 and 1 do the same thing, so use 1 and -1
+
+* `\033[0B` Moves down one line
+* `\033[1B` Moves down one line
+* `\033[-1B` Stays on the same line
+
+Where you might think that 0 would keep the cursor still, it does not. -1 (negative one) is how you actually keep the cursor still.
+
+Once again, this has caused problems. Incrementing from -1 to 1 is not natural.
 
 ***
 
