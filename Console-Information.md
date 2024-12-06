@@ -38,3 +38,9 @@ This could perhaps be done from the script without additional user steps, becaus
 
 `ls /usr/lib/kbd/consolefonts`
 
+[see here](https://askubuntu.com/questions/1384501/installing-custom-fonts-on-ubuntu-server)
+
+`dnf install bdf2psf`
+
+This package
+
