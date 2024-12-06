@@ -1,19 +1,38 @@
 As opposed to running in a GUI-based Terminal application.
 
-(I have not tried this yet.)
+Ideally, a big point of a script like this game would be to use it without a GUI.
 
-Ideally, a big point of a script like this game would be to use it in places wear normal GUI application do not function.
+Fonts used in the console are limited to 512 characters, which excludes the ones included in this game.
 
-Fonts used in the console are very minimal. They typically exclude some characters used in this script.
+Conceivably one would:
 
-I'm thinking that the following steps would be ideal.
+1. add the right characters to a custom font file, within the 512.
+2. change the codes in the script to use the ones used in the custom font file
 
-1. setfont -o fontfilename
+The fonts I have encountered  are in psf format. In my few attempts, FontForge as been unable to recognize these in psf or psf.gz formats.
+
+The steps to accomplish this might be numerous like:
+
+1. convert psf font to bdf
+2. convert bdf to ttf
+3. customize font with fontforge
+4. convert ttf to bdf
+5. convert bdf to psf
+6. gzip psf to gz
+7. alter numbers in the script
+
+In practice, I think the following steps would be ideal.
+
+1. setfont -o fontfilename.psf / bdf?
 2. function adds custom chars to the fontfile
 3. setfont fontfilename
 4. setfont -d
 
 This would require no admin privileges, but it might require added attention to licensing.
+
+On Fedora:
+
+`ls /usr/lib/kbd/consolefonts`
 
 ### Font size in the console
 
@@ -21,26 +40,6 @@ This would require no admin privileges, but it might require added attention to 
 
 (doubles the font size)
 
-see [this help post](https://askubuntu.com/questions/1384501/installing-custom-fonts-on-ubuntu-server)
+`setfont -h32`
 
-#### choose a .ttf font file
-
-#### convert the .ttf font file
-
-The console does not use .ttf files
-
-`dnf/apt install otf2bdf`
-
-`otf2bdf -p 18 -r 96 -o newfont.bdf oldfont.ttf`
-
-setfont options:
-
-```
-       -h H   Override font height.
-
-       -d     Doubles the size of the font, by replicating all of its pixels vertically and horizontally.  This is suitable for high pixel density (e.g. "4k") displays on
-              which the standard fonts are too small to be easily legible.  Due to kernel limitations, this is suitable only for 16x16 or smaller fonts.
-
-       -o file
-              Save previous font in file.
-```
+(sets font size to 32)
