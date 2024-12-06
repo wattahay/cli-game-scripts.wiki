@@ -6,6 +6,15 @@ Ideally, a big point of a script like this game would be to use it in places wea
 
 Fonts used in the console are very minimal. They typically exclude some characters used in this script.
 
+I'm thinking that the following steps would be ideal.
+
+1. setfont -o fontfilename
+2. function adds custom chars to the fontfile
+3. setfont fontfilename
+4. setfont -d
+
+This would require no admin privileges, but it might require added attention to licensing.
+
 ### Font size in the console
 
 `setfont -d`
@@ -22,7 +31,7 @@ The console does not use .ttf files
 
 `dnf/apt install otf2bdf`
 
-`otf2bdf -p 18 -r 96 -o fc-nerd.bdf fc-nerd.ttf`
+`otf2bdf -p 18 -r 96 -o newfont.bdf oldfont.ttf`
 
 setfont options:
 
