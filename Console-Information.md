@@ -21,7 +21,7 @@ The steps to accomplish this might be numerous like:
 6. gzip psf to gz
 7. alter numbers in the script
 
-In practice, I think the following steps would be ideal.
+Once this was done, the process of using the script in the console might look like this:
 
 1. setfont -o fontfilename.psf / bdf?
 2. function adds custom chars to the fontfile
