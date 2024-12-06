@@ -1,11 +1,11 @@
 ## -f
 `python3 beast.py -f`
 
-This option makes the game fit to the existing terminalsize. There is a small border.
+This option makes the game fit to that present terminal size. There is a small border.
+
+Once the game is started, the board size does not change. In the future this might be a pre-level setting.
 
 The game does not go lower than 40 width by 20 height.
-
-The game will NOT get bigger after the board is created. In the future this might be a pre-level setting.
 
 It makes sense to:
 
