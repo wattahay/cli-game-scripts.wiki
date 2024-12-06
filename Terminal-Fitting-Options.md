@@ -28,7 +28,7 @@ Adding a number to the -f option creates more padding around a fitted board, but
 
 With varying terminals sometimes the spacing behaves differently. This option can help with some terminals that might have flickering issues when the default spacing is not big enough to fit the board.
 
-Once again, the terminal can easily be increased in size either way. Pressing the 'r' key in-game will center the spacing.
+Once again, the terminal can be increased in size after starting the game. Pressing the 'r' key in-game will center the spacing.
 
 ## -w:xx
 
