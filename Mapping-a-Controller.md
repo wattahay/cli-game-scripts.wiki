@@ -40,7 +40,7 @@ KYBD = [ # Customize the 3 options below with key codes from getkeycodes, as wel
 ```
 
 
-###Steps on Major Linux distribution:
+### Steps on Major Linux distribution:
 
 1. Install the Flatpak for AntiMicroX
 2. Load the controller file from the repository
