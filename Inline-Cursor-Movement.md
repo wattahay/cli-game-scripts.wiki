@@ -10,7 +10,7 @@ Both `\033` and `\x1b` work in this case of Python on Linux. If you look at the 
 
 I prefer to use `\033` for readability.
 
-It is said that `\033` is in octal, whereas and `\x1B` is in hexidecimal, and that `\x1B` is more performant.
+It is said that `\033` is in octal and `\x1B` is in hexidecimal, and that `\x1B` is slightly more performant.
 
 ### Cursor 
 
