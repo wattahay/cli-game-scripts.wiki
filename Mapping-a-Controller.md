@@ -10,8 +10,8 @@ There are instruction below on how to do it.
            AntiMicroX Controller Mapping
 
                LB                 RB          
-            /======\___________/======\      
-        LT /                           \ RT      Up: D^ (to i) 105,73
+            /======\           /======\      
+        LT /        \---------/        \ RT      Up: D^ (to i) 105,73
           /  /--\      /--\        |Y|  \      Down: Dv (to u) 117,85
          /  | LS |  B | GD | S  |X|   |B|\    Right: D> (to o) 111,79
          |   \__/      \__/        |A|    |    Left: D< (to y) 121,89
