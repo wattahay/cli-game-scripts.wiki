@@ -2,17 +2,27 @@ When printing to the terminal with Python, practically all terminals will interp
 
 ### Prefix
 
+It is worth noting that the second half of these sequences are somewhat common between environmental contexts such as the language and operating system). The prefixes on the other hand tend to change more frequently according to context
+
 In Bash, \e is understood in printf.
 
-Both \033 and \x1b work in this case of Python on Linux. If you look at the debug stats, you will see that the terminal converts \003 to \x1b. 
+Both \033 and \x1b work in this case of Python on Linux. If you look at the debug stats, you will see that the terminal converts \003 to \x1b.
 
-It is said that \033 is in octal, whereas and \x1B is in hexidecimal, and that \x1B is more performant. However, the difference is negligible. I prefer to use \033 for readability.
+I prefer to use \033 for readability.
+
+It is said that \033 is in octal, whereas and \x1B is in hexidecimal, and that \x1B is more performant.
 
 ### Cursor 
 
 * \033[?25l hides the cursor from view, which seems to only be necessary when the escape sequences are not accompanied by any text.
+** I am not using the question mark as a wild-card here. It is how this sequence is used.
 * \033[s save current cursor position
 * \033[u return cursor to last saved position
+** [s and [u are used in combination. They have proven to be surprisingly straight forward.
+
+### Text Spaces
+
+Basic spaces have come in handy for ensuring that a string will write over longer lines of pre-existing text.
 
 ### Using `[x;xH`
 
