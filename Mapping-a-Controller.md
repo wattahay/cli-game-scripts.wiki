@@ -6,9 +6,7 @@ There are instruction below on how to do it.
 
 ### Controller Mapping
 
-```
-           AntiMicroX Controller Mapping
-       
+```       
               LB                   RB         
            /======\_____________/======\            Up: D^ (to i) 105,73
       LT  /  /--\       __        |Y|   \  RT     Down: Dv (to u) 117,85
