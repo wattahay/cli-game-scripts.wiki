@@ -33,7 +33,7 @@ Basic spaces have come in handy for ensuring that a string will write over longe
 * `\033[1;1H` very top left position of terminal
 * `\033[2;2H` next position down, and next one right
 
-This has facilitated lurking off-by-one errors, because of tweaking a one or zero on different days.
+This has facilitated lurking off-by-one errors, because of tweaking a one or zero on different days. Knowing is more than half the battle in this case.
 
 One should assume that `1` is the right place to start for most purposes. It still gets weird when performing math on the numbers.
 
