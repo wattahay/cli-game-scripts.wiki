@@ -1,6 +1,20 @@
-When printing to the terminal with Python, practically all terminals will interpret these escape sequences for cursor movements, when using them inline with text.
+When printing to the terminal with Python, practically all terminals will interpret these escape sequences for cursor movements, when using them inline with text. There are several thorough references online.
 
-### Using `x;xH`
+### Prefix
+
+In Bash, \e is understood in printf.
+
+Both \033 and \x1b work in this case of Python on Linux. If you look at the debug stats, you will see that the terminal converts \003 to \x1b. 
+
+It is said that \033 is in octal, whereas and \x1B is in hexidecimal, and that \x1B is more performant. However, the difference is negligible. I prefer to use \033 for readability.
+
+### Cursor 
+
+* \033[?25l hides the cursor from view, which seems to only be necessary when the escape sequences are not accompanied by any text.
+* \033[s save current cursor position
+* \033[u return cursor to last saved position
+
+### Using `[x;xH`
 
 #### 0 and 1 do the same thing, so use 1 :(
 
@@ -10,9 +24,9 @@ When printing to the terminal with Python, practically all terminals will interp
 
 This has facilitated lurking off-by-one errors, because of tweaking a one or zero on different days.
 
-One should assume that **1** is the right place to start for most purposes. This is because incrementing from zero, creates a single missing line, or one single instance of a problem, where 0 and 1 did exactly the same thing over each other.
+One should assume that **1** is the right place to start for most purposes. It still gets weird when performing math on the numbers.
 
-### Using `xA, xB, xC, and xD`
+### Using `[xA, [xB, [xC, and [xD`
 
 #### Again, 0 and 1 do the same thing, so use 1 and -1
 
@@ -63,8 +77,4 @@ Once again, this has caused problems. Incrementing from -1 to 1 is not natural.
 
 * \033[0m resets all formatting, but does not effect cursor position
 
-### Prefix
 
-\033 could be replaced  with \x1B (in this case of Python on Linux).
-
-It is said that \033 is in octal, whereas and \x1B is in hexidecimal, and that \x1B is more native to Linux systems. However, the difference is negligible, and I prefer to use \033 for readability. 
