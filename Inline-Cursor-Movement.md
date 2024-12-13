@@ -16,6 +16,7 @@ It is said that `\033` is in octal and `\x1B` is in hexidecimal, and that `\x1B`
 
 
 * `\033[0m` although it resets all formatting, it does not effect cursor position
+* `\033[?7l` takes out line wrap for that line
 * `\033[?25l` hides the cursor from view, which seems to only be necessary when the escape sequences are not accompanied by any text.
     * I am not using the question mark as a wild-card here. It is how this sequence is used.
 * `\033[s` save current cursor position
