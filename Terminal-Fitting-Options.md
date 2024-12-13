@@ -1,20 +1,20 @@
 ## -f
 `python3 beast.py -f`
 
-This option makes the game fit to that present terminal size. There is a small border.
+This option makes the game fit to that present terminal size with one row for game stats.
 
 Once the game is started, the board size does not change. In the future this might be a pre-level setting.
 
-The game does not go lower than 40 width by 20 height.
+The game does not go lower than 30 width by 15 height.
+
+The terminal size can be increased while on the intro screen, or by pressing 'r' during a level.
 
 It makes sense to:
 
 1. make the terminal the desired size of the board
 2. start the game: `python3 beast.py -f`
 3. increase the size of the terminal
-4. start a level
-5. press 'r' to center the board
-6. the board will not get larger, but it will get centered
+4. the board will not get larger, but it will get centered
 
 However, making the terminal smaller than the board never works.
 
@@ -26,9 +26,9 @@ For now this option means that the intro screen is transparent because of a regr
 
 Adding a number to the -f option creates more padding around a fitted board, but makes a smaller game size. 
 
-With varying terminals sometimes the spacing behaves differently. This option can help with some terminals that might have flickering issues when the default spacing is not big enough to fit the board.
+With varying terminals sometimes the spacing behaves differently. This option can help with some terminals that might have flickering issues.
 
-Once again, the terminal can be increased in size after starting the game. Pressing the 'r' key in-game will center the spacing.
+
 
 ## -w:xx
 
