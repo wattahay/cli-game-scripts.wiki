@@ -40,7 +40,7 @@ The same is true for the -h option.
 
 ## -h:xx
 
-`python3 beast.py -f:4 -w:50`
+`python3 beast.py -f:4 -h:50`
 
 `python3 beast.py -h:28 -w:50`
 
