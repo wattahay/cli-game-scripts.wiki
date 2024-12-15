@@ -18,8 +18,6 @@ It makes sense to:
 
 However, making the terminal smaller than the board never works.
 
-For now this option means that the intro screen is transparent because of a regression bug, although it does not look bad.
-
 ## -f:x
 
 `python3 beast.py -f:4`
